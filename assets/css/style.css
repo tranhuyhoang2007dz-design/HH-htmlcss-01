@@ -53,16 +53,27 @@ color:#FFFFFF
     -webkit-box-orient: vertical;
     overflow: hidden;
 }
-/* Header */
-.header{
+/* Hero */
+.fixed-header{
+padding-top:26px;
+position:sticky;
+top:-26px;
+z-index: 1;
+background: #E6F0FF;
+}
+.hero-warp{
     position:relative;
+    display:flex;
+    flex-direction: column;
     background:#E6F0FF;
     height: 100vh;
 }
 .navbar{
     display:flex;
     align-items: center;
-    padding-top:38px;
+    /* padding-top:38px; */
+    padding:12px 0px;
+   
 }
 .navbar ul{
     display:flex;
